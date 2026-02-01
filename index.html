@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    body {
+      position: relative;
+      z-index: 0;
+    }
+    .container {
+      width: 80%;
+      padding-left: 150px;
+      padding-right: 150px;
+    }
+    .container P {
+      font-family: sans-serif;
+    }
+
+    .top {
+      width: 100%;
+      z-index: 1;
+
+      display: flex;
+      flex-direction: column;
+    }
+    .top-top {
+      padding-left: 150px;
+      padding-right: 150px;
+      display: flex;
+      gap: 20px;
+      justify-content: end;
+      border-bottom: solid 1px gray;
+    }
+    .top-top p:hover {
+      color: green;
+    }
+    .top-bottom {
+      padding-left: 150px;
+      padding-right: 150px;
+      display: flex;
+      justify-content: space-between;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .top-bottom:hover {
+      box-shadow: 0px 0px 10px 0px gray;
+    }
+    .logo {
+      width: 150px;
+      height: 30px;
+    }
+    .work {
+      display: flex;
+      margin-top: -10px;
+      gap: 30px;
+    }
+    .work p {
+      padding-bottom: 10px;
+    }
+    .work p:hover {
+      border-bottom: solid 2px green;
+    }
+    .shop {
+      margin-top: -10px;
+      display: flex;
+      gap: 20px;
+    }
+    .shop p {
+      padding: 5px;
+    }
+    .shop p:hover {
+      background-color: rgb(237, 236, 236);
+    }
+
+    .cards {
+      display: flex;
+      gap: 10px;
+      padding-bottom: 50px;
+    }
+    .card {
+      flex: 1;
+    }
+    .card pre {
+      color: green;
+      font-weight: 600;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+    .card p {
+      font-size: 16px;
+    }
+    .card img {
+      width: 100%;
+    }
+    .card img:hover {
+      transform: scaleX(1.02);
+      transform: scaleY(1.02);
+    }
+    .third-place {
+      display: flex;
+    }
+    .cards-2 {
+      display: flex;
+      flex: 2;
+      gap: 10px;
+    }
+    .card-2 img {
+      width: 250px;
+    }
+    .card-2:hover img {
+      transform: scale(1.05);
+    }
+    .card-2 {
+      flex: 1;
+    }
+    .right-side {
+      flex: 1;
+      gap: 10px;
+    }
+    .right-side h3 {
+      font-size: 24px;
+      margin: 0;
+      padding-bottom: 20px;
+    }
+    .right-side span {
+      font-size: 18px;
+      padding-left: 10px;
+      padding-top: 10px;
+      border-left: solid 3px green;
+    }
+    .right-side hr {
+      color: rgb(211, 210, 210);
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    .card-2 pre {
+      color: green;
+      font-weight: 600;
+    }
+    .forth-place {
+      padding-top: 40px;
+      display: flex;
+      flex-direction: column;
+    }
+    .forth-place h1 {
+      font-size: 50px;
+      margin: 0;
+    }
+    .forth-place p {
+      font-size: 20px;
+      font-weight: 200;
+    }
+    .cards-3 {
+      display: flex;
+      gap: 10px;
+    }
+    .card-3 {
+      flex: 1;
+      border: solid 1px rgb(176, 175, 175);
+      height: 200px;
+    }
+    .card-3:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+    .card-3 img {
+      width: 190px;
+    }
+    .card-3 p {
+      padding: 10px;
+      margin: 0;
+      font-size: 14px;
+      color: green;
+      font-weight: 600;
+    }
+    .card-3 span {
+      padding: 10px;
+      padding-top: 20px;
+      margin: 0;
+      font-weight: 600;
+      font-size: 20px;
+    }
+    .fifth-place {
+      text-align: center;
+      padding-top: 30px;
+      padding-bottom: 30px;
+      margin-top: 30px;
+      color: white;
+      background-color: rgb(0, 0, 27);
+    }
+    .fifth-place pre {
+      font-weight: 600;
+      color: green;
+    }
+    .fifth-place h2 {
+      font-size: 40px;
+      width: 500px;
+      padding-left: 350px;
+    }
+    .fifth-place p {
+      width: 700px;
+      padding-left: 250px;
+      font-family:
+        "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+      font-weight: 300;
+    }
+    .fifth-place button {
+      background-color: green;
+      color: black;
+      padding: 10px;
+
+      font-weight: 500;
+      border: solid 1px green;
+    }
+    .fifth-place button:hover {
+      background-color: rgb(0, 0, 27);
+      color: white;
+    }
+
+    .sixth-place {
+      padding-top: 40px;
+      display: flex;
+      gap: 20px;
+    }
+    .spans-6 {
+      flex: 1;
+    }
+    .spans-6 h2 {
+      font-size: 40px;
+    }
+    .spans-6 p {
+      font-size: 20px;
+    }
+    .image-6 {
+      flex: 1;
+      display: flex;
+      padding-top: 45px;
+      gap: 10px;
+    }
+    .image-6 img {
+      width: 300px;
+      height: 150px;
+    }
+    .image-6 p {
+      font-size: 14px;
+      font-weight: 600;
+      color: green;
+    }
+    .image-6 span {
+      width: 300px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .seventh-place {
+      margin-top: 40px;
+      padding-top: 40px;
+      padding-bottom: 40px;
+      background-color: rgb(220, 220, 220);
+    }
+    .seventh-place h2 {
+      font-size: 40px;
+      margin: 0;
+      padding-bottom: 20px;
+    }
+    .cards-4 {
+      display: flex;
+      gap: 10px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+    .card-4 {
+      flex: 1;
+      width: 280px;
+      background-color: white;
+    }
+    .card-4 img {
+      width: 283px;
+    }
+    .card-4 pre {
+      font-weight: 600;
+      color: green;
+      padding-left: 10px;
+    }
+    .card-4 p {
+      padding-left: 10px;
+      font-weight: 600;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .card-4:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+    .eighth-place {
+      display: flex;
+      padding-top: 40px;
+      gap: 30px;
+      padding-bottom: 40px;
+    }
+    .left-8 {
+      flex: 1;
+      padding-top: 20px;
+    }
+    .left-8 pre {
+      font-weight: 600;
+      color: green;
+    }
+    .left-8 h2 {
+      font-size: 40px;
+    }
+    .left-8 p {
+      font-weight: 300;
+      font-size: 18px;
+    }
+    .left-8 button {
+      background-color: white;
+      border: 0;
+      color: green;
+      font-weight: 600;
+      padding-left: 0;
+    }
+    .right-8 {
+      flex: 2;
+    }
+    .cards-5 {
+      display: flex;
+      gap: 10px;
+      padding-bottom: 20px;
+    }
+    .card-5 {
+      flex: 1;
+      padding: 10px;
+      border: solid 1px black;
+      border-radius: 5px;
+    }
+    .card-5 pre {
+      font-weight: 600;
+      color: green;
+    }
+    .card-5 span {
+      font-weight: 700;
+      padding-top: 10px;
+    }
+    .card6 {
+      padding: 20px;
+      border: solid 1px black;
+      border-radius: 5px;
+    }
+    .card6 h4 {
+      font-size: 40px;
+      margin: 0;
+    }
+    .card6 button {
+      background-color: white;
+      border: 0;
+      font-weight: 700;
+      padding-left: 0;
+    }
+    footer {
+      border-top: solid 5px green;
+      padding-top: 50px;
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .logo1 {
+      flex: 1;
+      width: 150px;
+      height: 30px;
+    }
+    .class-idk {
+      flex: 1;
+    }
+    .class-ydk {
+      flex: 1;
+    }
+    .class-thdk {
+      flex: 3;
+      border-left: solid 3px black;
+      padding-left: 30px;
+    }
+    .class-thdk h5 {
+      font-weight: 500;
+      font-family: sans-serif;
+    }
+    .class-thdk input {
+      width: 80%;
+      padding: 5px;
+      background-color: rgb(232, 230, 230);
+      border: 0;
+      margin-right: 10px;
+    }
+    .contact12 {
+      background-color: green;
+      padding: 5px;
+      text-align: center;
+    }
+    .class-thdk button {
+      background-color: green;
+      border: 0;
+      padding: 5px;
+    }
+    .burger-menu {
+      position: absolute;
+      top: 0px;
+      right: 20px;
+      border-radius: 50px;
+      width: 30px;
+      display: none;
+    }
+    .image-1 {
+      width: 30px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 6;
+    }
+    @media screen and (max-width: 500px) {
+      .cards {
+        display: flex;
+        flex-direction: column;
+      }
+      .card {
+        width: 450px;
+      }
+      .top-top {
+        display: none;
+      }
+      .top-bottom {
+        padding: 0;
+        box-shadow: 0px 0px 10px 0px gray;
+      }
+      .work {
+        display: none;
+      }
+      .shop {
+        display: none;
+      }
+      .container {
+        padding-left: 0px;
+      }
+
+      .third-place {
+        display: flex;
+        flex-direction: column;
+      }
+      .cards-2 {
+        width: 450px;
+        display: flex;
+        flex-direction: column;
+      }
+      .card-2 {
+        display: flex;
+        width: 450px;
+        gap: 20px;
+      }
+      .card-2 img {
+        width: 100px;
+        height: 100px;
+      }
+      .spans-2 p {
+        display: none;
+      }
+      .right-side {
+        width: 450px;
+        font-weight: 700;
+      }
+      .cards-3 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 450px;
+      }
+      .card-3 img {
+        width: 220px;
+      }
+      .fifth-place {
+        width: 450px;
+      }
+      .fifth-place h2 {
+        padding-left: 0;
+        font-size: 30px;
+      }
+      .fifth-place p {
+        padding-left: 30px;
+        font-size: 14px;
+        width: auto;
+      }
+      .sixth-place {
+        display: flex;
+        padding-top: 0;
+        flex-direction: column;
+      }
+      .image-6 {
+        display: flex;
+        flex-direction: column;
+        padding-top: 0;
+        width: 450px;
+      }
+      .spans-6 {
+        width: 450px;
+      }
+      .image-6 img {
+        width: 450px;
+        height: 200px;
+      }
+      .seventh-place {
+        width: 450px;
+      }
+      .cards-4 {
+        display: flex;
+        flex-direction: column;
+        width: 450px;
+      }
+      .card-4 {
+        width: 400px;
+      }
+      .card-4 img {
+        width: 400px;
+      }
+      .eighth-place {
+        display: flex;
+        flex-direction: column;
+        padding-left: 20px;
+        width: 450px;
+      }
+      .cards-5 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      footer {
+        display: flex;
+        flex-direction: column;
+        padding-left: 20px;
+      }
+      .class-thdk {
+        padding-left: 0;
+        border-left: 0;
+      }
+      .class-thdk input {
+        width: 75%;
+      }
+      .burger-menu {
+        position: absolute;
+        display: block;
+        left: auto;
+        right: 20px;
+      }
+    }
+
+    /* js things */
+
+    nav {
+      display: none;
+    }
+    ul li {
+      list-style: none;
+    }
+    .first:hover {
+      cursor: pointer;
+    }
+    .workplace {
+      width: 70%;
+      top: 130px;
+      position: absolute;
+      display: flex;
+      padding-left: 150px;
+      padding-right: 150px;
+      gap: 50px;
+      background-color: white;
+    }
+    .divka-menu {
+      width: 500px;
+      background-color: white;
+      position: absolute;
+      top: 30px;
+      height: 100%;
+      padding: 30px;
+    }
+    .divka-menu p {
+      padding-bottom: 20px;
+      color: green;
+      font-weight: 600;
+    }
+  </style>
+  <body>
+    <div class="top">
+      <div class="top-top">
+        <p>ABOUT</p>
+        <p>CAREERS</p>
+        <p>CONTACT US</p>
+        <p>SUBSCRIBE</p>
+      </div>
+      <div class="top-bottom">
+        <img src="2026-02-01_20-11-38.png" class="logo" />
+        <div class="work">
+          <p class="first">workplace Advisory</p>
+          <p>Clifton Strengths</p>
+          <p>Research&Polling</p>
+          <p>Courses&Events</p>
+          <p>News & Insights</p>
+        </div>
+        <div class="shop">
+          <p>Shop</p>
+          <p>Sign In</p>
+          <img src="" class="search" />
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="cards">
+        <div class="card">
+          <img src="2026-02-01_19-48-27.png" class="" />
+          <pre>Workplace</pre>
+          <h3>U.S. Employee Engagement Declines From 2020 Peak</h3>
+          <p>
+            Employee engagement has fallen from its 2020 peak, with sharp drops
+            among younger workers as role clarity, feeling cared about and
+            development erode.
+          </p>
+        </div>
+        <div class="card">
+          <img src="2026-02-01_19-50-46.png" class="" />
+          <pre>Workplace</pre>
+          <h3>Frequent Use of AI in the Workplace Continued to Rise in Q4</h3>
+          <p>
+            Frequent use of AI in the workplace has continued to rise, while
+            overall use has remained level. Use varies widely by industry, role
+            type and job level.
+          </p>
+        </div>
+        <div class="card">
+          <img src="2026-02-01_19-48-44.png" class="" />
+          <pre>Workplace</pre>
+          <h3>Span of Control: What's the Optimal Team Size for Managers?</h3>
+          <p>
+            The ideal span of control isn't universal. Gallup research shows
+            that a manager's talent and how they spend their time affect
+            performance when managing larger teams.
+          </p>
+        </div>
+      </div>
+      <div class="third-place">
+        <div class="cards-2">
+          <div class="card-2">
+            <img src="2026-02-01_19-50-08.png" />
+            <div class="spans-2">
+              <pre>World</pre>
+              <h4>U.S. Leadership Approval Drops Among NATO Allies</h4>
+              <p>
+                U.S. leadership approval within NATO countries fell sharply in
+                2025, dropping 14 percentage points to 21%.
+              </p>
+            </div>
+          </div>
+          <div class="card-2">
+            <img src="2026-02-01_19-51-24.png" />
+            <div class="spans-2">
+              <pre>Workplace</pre>
+              <h4>When Good Frontline Workers Make Bad Supervisors</h4>
+              <p>
+                Promoting top frontline performers into supervisors can
+                backfire. Gallup data show why promoting based on supervisory
+                talent and offering managerial training matters.
+              </p>
+            </div>
+          </div>
+          <div class="card-2">
+            <img src="2026-02-01_19-51-46.png" />
+            <div class="spans-2">
+              <pre>Politics</pre>
+              <h4>
+                New High of 45% in U.S. Identify as Political Independents
+              </h4>
+              <p>
+                A new high of 45% of U.S. adults identified as political
+                independents in 2025.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="right-side">
+          <h3>Trending Insights</h3>
+          <span>Volunteerism Has Recovered From Pandemic Low</span>
+          <hr />
+          <span>Perceived Threat From Big Business Growing</span>
+          <hr />
+          <span>How Russia's and Ukraine's Neighbors See Them</span>
+          <hr />
+          <span>EU Earns Steady, High Approval Across the Bloc</span>
+          <hr />
+          <span>Nurses Continue to Lead in Honesty and Ethics</span>
+        </div>
+      </div>
+      <div class="forth-place">
+        <h1>Global Indicators</h1>
+        <p>
+          Measuring progress on what matters most to workplaces and societies at
+          large.
+        </p>
+        <div class="cards-3">
+          <div class="card-3">
+            <img src="2026-02-01_19-52-06.png" />
+            <p>INDICATOR</p>
+            <span>Employee </span>
+          </div>
+          <div class="card-3">
+            <img src="2026-02-01_19-52-06.png" />
+            <p>INDICATOR</p>
+            <span>Artificial</span>
+          </div>
+          <div class="card-3">
+            <img src="2026-02-01_19-52-06.png" />
+            <p>INDICATOR</p>
+            <span>Hybrid Work</span>
+          </div>
+          <div class="card-3">
+            <img src="2026-02-01_19-52-06.png" />
+            <p>INDICATOR</p>
+            <span>Economic </span>
+          </div>
+          <div class="card-3">
+            <img src="2026-02-01_19-52-06.png" />
+            <p>INDICATOR</p>
+            <span>Life Evaluation </span>
+          </div>
+          <div class="card-3">
+            <img src="2026-02-01_19-52-06.png" />
+            <p>INDICATOR</p>
+            <span>Employee </span>
+          </div>
+        </div>
+      </div>
+      <div class="fifth-place">
+        <pre>FEATURED RESEARCH</pre>
+        <h2>West Health-Gallup Center on Healthcare</h2>
+        <p>
+          The West Health-Gallup Center on Healthcare in America delivers
+          rigorous research and data-driven insights to elevate public voices
+          and drive meaningful conversations about the nation’s healthcare
+          system.
+        </p>
+        <button>VISIT THE CENTER</button>
+      </div>
+      <div class="sixth-place">
+        <div class="spans-6">
+          <h2>
+            New State Rankings Expose Cracks in America’s Healthcare System
+          </h2>
+          <p>
+            A first-of-its-kind West Health-Gallup study shows that America’s
+            healthcare system is not working for everyone, offering a
+            state-by-state look at how people experience cost, quality and
+            access to care across all 50 states and the District of Columbia.
+          </p>
+        </div>
+        <div class="image-6">
+          <img src="2026-02-01_19-52-31.png" />
+          <div class="image-span-6">
+            <p>WELLBEING</p>
+            <span>How Do Americans Experience Healthcare in Their State?</span>
+          </div>
+        </div>
+      </div>
+      <div class="seventh-place">
+        <h2>More Reports</h2>
+        <div class="cards-4">
+          <div class="card-4">
+            <img src="2026-02-01_19-52-47.png" />
+            <pre>REPORT</pre>
+            <p>State of the Global Workplace Report</p>
+          </div>
+          <div class="card-4">
+            <img src="2026-02-01_19-52-47.png" />
+            <pre>REPORT</pre>
+            <p>State of the World’s Emotional Health</p>
+          </div>
+          <div class="card-4">
+            <img src="2026-02-01_19-52-47.png" />
+            <pre>REPORT</pre>
+            <p>World Happiness Report</p>
+          </div>
+          <div class="card-4">
+            <img src="2026-02-01_19-52-47.png" />
+            <pre>REPORT</pre>
+            <p>Global Leadership Report: What Followers Want</p>
+          </div>
+        </div>
+      </div>
+      <div class="eighth-place">
+        <div class="left-8">
+          <pre>ABOUT GALLUP</pre>
+          <h2>Analytics & Advice That Empower Leaders</h2>
+          <p>
+            We provide data no one else has, to help you make decisions no one
+            else can. And we go beyond research to help your organization
+            maximize human potential.
+          </p>
+          <button>LEARN MORE ABOUT US ></button>
+        </div>
+        <div class="right-8">
+          <div class="cards-5">
+            <div class="card-5">
+              <pre>OUR EXPERIENCE</pre>
+              <h4>90+ years</h4>
+              <p>of public opinion survey research expertise.</p>
+              <span>See our latest insights ></span>
+            </div>
+            <div class="card-5">
+              <pre>OUR SCALE</pre>
+              <h4>98%+</h4>
+              <p>
+                of the world's population is represented by Gallup's World Poll.
+              </p>
+              <span>Learn about our global research ></span>
+            </div>
+            <div class="card-5">
+              <pre>OUR CLIENTS</pre>
+              <h4>4,000+</h4>
+              <p>organizations use our workplace performance platform.</p>
+              <span>Explore the Gallup Access platform ></span>
+            </div>
+            <div class="card-5">
+              <pre>OUR IMPACT</pre>
+              <h4>36M+</h4>
+              <p>people have discovered their CliftonStrengths</p>
+              <span>Learn about the CliftonStrengths assessment ></span>
+            </div>
+          </div>
+          <div class="card6">
+            <h4>Connect With Us</h4>
+            <p>
+              Learn how we can help you solve your most important challenges.
+            </p>
+            <button>Contact Us ></button>
+          </div>
+        </div>
+      </div>
+      <footer>
+        <img src="2026-02-01_20-11-38.png" class="logo1" />
+        <div class="class-idk">
+          <p>About Us</p>
+          <p>Careers</p>
+          <p>Locations</p>
+          <p>News</p>
+        </div>
+        <div class="class-ydk">
+          <p>Media Center</p>
+          <p>Gallup Speakers</p>
+          <p>Customer Support</p>
+          <p class="contact12">CONTACT US</p>
+        </div>
+        <div class="class-thdk">
+          <h5>Subscribe to Our Latest Insights</h5>
+          <input type="text" placeholder="Your Email Address" /><button>
+            SIGN UP
+          </button>
+        </div>
+      </footer>
+    </div>
+    <nav id="nav-1">
+      <ul>
+        <li>Employee Engagement & Experience</li>
+        <li>Organizational Culture</li>
+        <li>Leadership Development</li>
+      </ul>
+      <ul>
+        <li>Talent Identification & Hiring</li>
+        <li>Customer Centricity</li>
+        <li>Wellbeing</li>
+      </ul>
+      <ul>
+        <li>CliftonStrengths for Organizations</li>
+        <li>AI Adoption</li>
+        <li>Science of Teams</li>
+        <li>View More</li>
+      </ul>
+    </nav>
+    <div class="burger-menu">
+      <img src="2026-02-01_20-11-38.png" class="image-1" id="image-1" />
+      <img
+        src="2026-02-01_20-11-38.png"
+        class="image-2"
+        style="
+          width: 30px;
+          border-radius: 50%;
+          position: absolute;
+          top: 0;
+          left: 0;
+          z-index: 4;
+        "
+      />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
